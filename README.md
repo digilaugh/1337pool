@@ -74,6 +74,6 @@ The Norm is 42's coding standard. The rules that shape most of this code:
 
 ## Author
 
-**Ilyas El Qarfi** · [@digilaugh](https://github.com/digilaugh)
+**Ilyas ELQarfi** · [@digilaugh](https://github.com/digilaugh)
 
 Written during the 1337 piscine, July to September 2024.
